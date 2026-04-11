@@ -30,4 +30,39 @@
             }, 2000);
         }
     </script>
+    <style>
+        /* إضافة تأثير "تنسيم" أو تنفس للموقع */
+        @keyframes breathe {
+            0% { box-shadow: 0 0 20px rgba(212, 175, 55, 0.1); }
+            50% { box-shadow: 0 0 40px rgba(0, 170, 255, 0.2); }
+            100% { box-shadow: 0 0 20px rgba(212, 175, 55, 0.1); }
+        }
+
+        body {
+            background: radial-gradient(circle at center, #0a0a0a 0%, #050505 100%);
+            animation: breathe 10s infinite ease-in-out;
+        }
+
+        .header {
+            font-family: 'Cinzel', serif; /* خط يوحي بالعراقة والسيادة */
+            background: linear-gradient(90deg, var(--silver), var(--gold), var(--silver));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-transform: uppercase;
+        }
+
+        .matrix-64 {
+            backdrop-filter: blur(10px); /* ضبابية توحي بالغموض الواضح */
+            border-radius: 20px;
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        .cell {
+            border-radius: 50%; /* تحويل الخلايا لدوائر تشبه جزيئات الماء */
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+    </style>
+
+
+
 
