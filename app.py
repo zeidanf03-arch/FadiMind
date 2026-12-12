@@ -88,5 +88,12 @@ with tab2:
             filtered_df = df_data[mask.any(axis=1)]
 
         st.dataframe(filtered_df, use_container_width=True)
+        csv_data = filtered_df.to_csv(index=False).encode("utf-8-sig")
+        st.download_button(
+            label="تحميل النتائج المفلترة (CSV)",
+            data=csv_data,
+            file_name="filtered_data.csv",
+            mime="text/csv",
+        )
     else:
         st.info("ارفع ملف CSV أو Excel لمعاينة عدد الصفوف والأعمدة والبحث السريع داخله.")
