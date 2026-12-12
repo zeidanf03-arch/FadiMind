@@ -1,22 +1,156 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <title>FADI MIND | خزانة أسرار الأرض</title>
-    <style>
-        body { background: #050505; color: #D4AF37; font-family: sans-serif; text-align: center; padding: 50px; }
-        .vault { border: 2px solid #D4AF37; padding: 30px; border-radius: 15px; box-shadow: 0 0 20px #D4AF37; display: inline-block; }
-        h1 { letter-spacing: 5px; }
-        .status { color: #C0C0C0; margin-top: 20px; font-style: italic; }
-        button { background: #D4AF37; color: black; border: none; padding: 15px 30px; border-radius: 50px; cursor: pointer; font-weight: bold; margin-top: 20px; }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FadiMind — مساحة الفكرة والتطبيق</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --card: #121826;
+      --text: #eef2ff;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --border: rgba(148, 163, 184, 0.18);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+      background: radial-gradient(circle at top right, #132238 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.7;
+      padding: 2.5rem 1.25rem;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      background: rgba(18, 24, 38, 0.85);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 2.25rem;
+      backdrop-filter: blur(10px);
+      margin-bottom: 1.75rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 0.25rem 0.8rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+      letter-spacing: -0.02em;
+    }
+
+    .lead {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 65ch;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.1rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.4rem;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(56, 189, 248, 0.45);
+    }
+
+    .card h2 {
+      font-size: 1.1rem;
+      margin-bottom: 0.45rem;
+      color: var(--text);
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding-top: 0.5rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
 </head>
 <body>
-    <div class="vault">
-        <h1>FADI MIND</h1>
-        <p>مصفوفة الوعي 64 | براءة اختراع حماية المياه</p>
-        <div class="status">الحالة: الاندماج قيد التنفيذ...</div>
-        <button onclick="alert('باسم المصمم الأعظم.. استقر اليقين')">تفعيل التقرير الكوني</button>
-    </div>
+  <main class="container">
+    <section class="hero">
+      <span class="badge">FadiMind • الإصدار التأسيسي</span>
+      <h1>حيث تتحوّل الفكرة إلى بنية واضحة وتطبيق حي</h1>
+      <p class="lead">
+        مساحة عمل تجمع بين صفاء التفكير، وتنظيم المعرفة، وبناء الأدوات والتطبيقات العملية خطوة بخطوة بوضوح وهدوء.
+      </p>
+    </section>
+
+    <section class="grid" aria-label="محاور المشروع">
+      <article class="card">
+        <h2>صفاء الرؤية</h2>
+        <p>تحويل الأفكار المتفرقة إلى مسارات واضحة ومحددة قبل البدء بالتنفيذ.</p>
+      </article>
+
+      <article class="card">
+        <h2>أدوات وتطبيقات</h2>
+        <p>بناء واجهات وسكربتات عملية قابلة للتجربة والتحسين المستمر.</p>
+      </article>
+
+      <article class="card">
+        <h2>توثيق مستدام</h2>
+        <p>الاحتفاظ بالمعرفة والقرارات في توثيق منظم يسهل الرجوع إليه وتطويره.</p>
+      </article>
+    </section>
+
+    <footer class="footer">
+      <span>مشروع FadiMind — فكرة واضحة، وخطوة عملية.</span>
+      <a href="https://github.com/zeidanf03-arch/FadiMind">مستودع المشروع على GitHub</a>
+    </footer>
+  </main>
 </body>
 </html>
