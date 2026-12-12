@@ -1,0 +1,28 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Streamlit & Local State
+.streamlit/secrets.toml
+*.log
+
+# Data Archives, Exports & Large Files
+*.zip
+*.rar
+*.7z
+*.csv
+*.xlsx
+*.xls
+*.json
+!package.json
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
