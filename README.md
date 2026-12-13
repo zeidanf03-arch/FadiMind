@@ -29,18 +29,18 @@
 ---
 
 ## 🚀 Quick Start | طريقة التشغيل محلياً
-git clone https://github.com/zeidanf03-arch/FadiMind.git
-cd FadiMind
-pip install -r requirements.txt
-streamlit run app.py
+* **git clone https://github.com/zeidanf03-arch/FadiMind.git** 
+* **cd FadiMind** 
+* **pip install -r requirements.txt** 
+* **streamlit run app.py** 
 
 ---
 
  ## 👤 Author & Identity
-• Architect: Fadi Zeidan
-• ORCID: 0009-0006-0225-7856
-• GitHub: @zeidanf03-arch
-• Contact: fadizeidan16@gmail.com
+* **• Architect: Fadi Zeidan** 
+* **• ORCID: 0009-0006-0225-7856** 
+* **•GitHub: @zeidanf03-arch** 
+* **•Contact: fadizeidan16@gmail.com** 
    
    
    
