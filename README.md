@@ -27,13 +27,15 @@
 * **Containerization:** Docker support included
 
 ---
-
 ## 🚀 Quick Start | طريقة التشغيل محلياً
 
 1. **Clone the repository:**
    ```bash
    git clone [https://github.com/zeidanf03-arch/FadiMind.git](https://github.com/zeidanf03-arch/FadiMind.git)
    cd FadiMind
+
+   pip install -r requirements.txt
+   streamlit run app.py
    👤 Author & Identity
 • Architect: Fadi Zeidan
 • ORCID: 0009-0006-0225-7856
