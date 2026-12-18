@@ -9,9 +9,21 @@ env/
 .pytest_cache/
 *.joblib
 
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+secrets/
+
 # Streamlit & Local State
 .streamlit/secrets.toml
 *.log
+
+# Web tooling
+node_modules/
+dist/
+build/
 
 # Data Archives, Exports & Large Files
 *.zip
