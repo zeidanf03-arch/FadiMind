@@ -7,9 +7,21 @@ __pycache__/
 venv/
 env/
 
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+secrets/
+
 # Streamlit & Local State
 .streamlit/secrets.toml
 *.log
+
+# Web tooling
+node_modules/
+dist/
+build/
 
 # Data Archives, Exports & Large Files
 *.zip
