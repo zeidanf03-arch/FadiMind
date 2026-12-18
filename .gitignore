@@ -6,6 +6,8 @@ __pycache__/
 .venv/
 venv/
 env/
+.pytest_cache/
+*.joblib
 
 # Streamlit & Local State
 .streamlit/secrets.toml
@@ -20,6 +22,17 @@ env/
 *.xls
 *.json
 !package.json
+
+# Environment & Secrets
+.env
+.env.*
+*.pem
+*.key
+secrets/
+
+# Rust
+/target/
+**/*.rs.bk
 
 # OS & Editor Files
 .DS_Store
