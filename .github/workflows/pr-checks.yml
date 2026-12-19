@@ -1,0 +1,49 @@
+name: PR Merge & Tests
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+
+concurrency:
+  group: pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  merge-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout PR merge ref
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Verify no conflict markers remain
+        run: |
+          if git grep -nE '^(<<<<<<<|=======|>>>>>>>)' -- ':!.github/workflows/pr-checks.yml'; then
+            echo "Conflict markers detected."
+            exit 1
+          fi
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f requirements-dev.txt ]; then
+            pip install -r requirements-dev.txt
+          elif [ -f requirements.txt ]; then
+            pip install -r requirements.txt
+          fi
+
+      - name: Run tests
+        run: |
+          if command -v pytest >/dev/null 2>&1; then
+            pytest -q
+          else
+            python -m unittest discover -s tests
+          fi
